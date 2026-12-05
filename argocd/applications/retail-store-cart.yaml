@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: retail-store-cart
+  name: retail-store-cartw
   namespace: argocd
   annotations:
     argocd.argoproj.io/sync-wave: "1"
