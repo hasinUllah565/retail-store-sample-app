@@ -187,7 +187,7 @@ aws configure
 ### Step 2. Clone the Repository:
 
 ```sh
-git clone https://github.com/LondheShubham153/retail-store-sample-app.git
+git clone https://github.com/hasinUllah565/retail-store-sample-app.git
 ```
 
 > [!IMPORTANT]
